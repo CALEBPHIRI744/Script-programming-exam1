@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let discount=0;
+        let CalculateDiscount=(price, customerType, isHoliday)=>{
+
+            if (price<5){
+                console.log(`the selling price is ${price}`)
+            }
+            else if (customerType=="Regular"){
+                discount=0.05;
+                discountedPrice=0.05*price;
+                total=price- discountedPrice
+                console.log(`The selling price is ${total}`)
+                
+            }
+
+        }
+    </script>
+</body>
+</html>

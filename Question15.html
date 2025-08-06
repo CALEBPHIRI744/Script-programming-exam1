@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 id="heading">We are writing an in Script Programming</h1>
+    <p id="paragraph">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident quod,
+      facere unde nemo dolorem magni excepturi ducimus dolorum maiores
+      aspernatur iste recusandae sit neque odio quam quos culpa sed illo.
+    </p>
+    <script>
+      let ChangingContents = () => {
+        let head = document.getElementById("heading");
+        let parag = document.getElementById("paragraph");
+        head.innerText = "Changed to we are now done with the exams";
+        parag.innerText = "Lorem changed";
+      };
+      setInterval(ChangingContents, 2000);
+    </script>
+  </body>
+</html>

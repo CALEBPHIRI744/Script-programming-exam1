@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let TrafficCross = (Option) => {
+        if (Option == "red") {
+          console.log("stop");
+        } else if (Option == "yellow") {
+          console.log("get ready");
+        }
+        if (Option == "green") {
+          console.log("go");
+        }
+      };
+      // switch part
+      switch (Option) {
+        case "red":
+          console.log("Stop");
+          break;
+        case "Yellow":
+          console.log("Get ready");
+          break;
+        case "green":
+          console.log("go");
+          break;
+      }
+      TrafficCross("red");
+    </script>
+  </body>
+</html>

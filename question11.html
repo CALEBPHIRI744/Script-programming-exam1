@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+const Order={
+    orderId:"Order-2025",
+    customer:{
+        id:"Cust-1001",
+        name:"joe Doe",
+        email:"joedoe@gmail.com"
+    },
+    address :{
+        street:"45 independence drive",
+        city:"Lilongwe",
+        country:"Malawi",
+ },
+ items:[
+    {
+        productId:"p-001",
+        name:"Wireless mouse",
+        quantity:2,
+        price:7500
+    },
+    {
+productId:"p-002",
+        name:"Mechanical keyboard",
+        quantity:1,
+        price:25500
+    }
+ ],
+ payment:{
+    method:"AirtelMoney",
+    phone:99984989988,
+    transactionId:"TNX-900123",
+    success:true,
+
+ },
+ delivery:{
+    method:"Courier",
+    status:"in transit",
+    estimatedDelivery:"2025-08-10"
+ },
+ orderTotal:40500
+
+    
+ 
+}
+
+       
+//functional
+
+function Order(orderId, customer, address, items, payment, delivery, createdAt, updatedAt, orderTotal) {
+  this.orderId = orderId;
+  this.customer = customer;
+  this.address = address;
+  this.items = items;
+  this.payment = payment;
+  this.delivery = delivery;
+  this.createdAt = createdAt;
+  this.updatedAt = updatedAt;
+  this.orderTotal = orderTotal;
+}
+//class object
+class PostClass {
+  constructor(orderId, customer, address, items, payment, delivery, createdAt, updatedAt, orderTotal) {
+    this.postId = postId;
+    this.customer = customer;
+    this.address = address;
+    this.items = items;
+    this.payment = payment;
+    this.delivery = delivery;
+    this.createdAt = createdAt;
+    this.updatedAt = updatedAt;
+    this.orderTotal = orderTotal;
+  }
+}
+//update transaction id
+Order.transactionId.push({
+  text: "TNX-788",
+  timestamp: new Date().toISOString()
+});
+
+//update total
+Order.orderTotal.push({
+ orderTotal:9000,
+});
+
+let Order=JSON.stringify(Order)
+let Order1=JSON.parse(Order);
+console.log(Order)
+console.log(Order1)
+
+    </script>
+</body>
+</html>

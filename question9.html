@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Caleculating the average of numbers in an array</h2>
+    <script>
+      let array = [23, 34];
+      let sum = 0;
+      let m = array.length;
+      console.log(m);
+
+      const NumAverage = (array) => {
+        for (let i = 0; i < m; i++) {
+          sum += array[i];
+          console.log(sum);
+          average = sum / m;
+        }
+
+        return average;
+      };
+     console.log( NumAverage(23, 34));
+    </script>
+  </body>
+</html>

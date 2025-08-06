@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      array = [675, 90, -90];
+      let count = 0;
+      k=array.length;
+      let NegativeNums = (array) => {
+        for (let m = 0; m < k; m++) {
+          if (array[m] < 0) {
+            count++;
+          }
+          return count;
+          
+        }
+        
+      };
+     console.log( NegativeNums())
+    </script>
+  </body>
+</html>
